@@ -1,28 +1,24 @@
-<div align="center">
+# Danilo Araujo
 
-# Front-end Developer | Angular & TypeScript
+**Front-end Developer · Angular & TypeScript · São Paulo, Brazil**
 
-Transformando problemas reais em experiências digitais simples, rápidas e bem construídas.
+I build responsive web applications with Angular and TypeScript. I use RxJS and NgRx to manage data flow, connect interfaces to REST APIs, and build reusable components that keep interactions consistent across screens.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Danilo%20Araujo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilo-ag)
+I care about accessibility, performance, and tests that cover what people actually do with a product.
 
-</div>
+[Connect with me on LinkedIn](https://www.linkedin.com/in/danilo-ag)
 
-## Sobre mim
+## Featured project
 
-Sou **Desenvolvedor Front-end**, com foco na criação de aplicações web escaláveis, responsivas e orientadas à experiência do usuário.
+### Agenda Aí
 
-Minha principal stack é **Angular + TypeScript**. No dia a dia, trabalho com arquitetura de componentes, gerenciamento de estado, integração com APIs REST, qualidade de código e evolução contínua de produtos digitais.
+Agenda Aí is a scheduling platform for customers and appointment-based businesses. Customers can book a time, businesses can manage their schedules, and administrators can oversee the platform.
 
-Também estou ampliando meus conhecimentos em **Java, Spring Boot, SQL, Python e MongoDB**, buscando uma visão cada vez mais completa do desenvolvimento de software — do banco de dados até a interface.
+I'm building the product from early prototypes through implementation. One design challenge is deciding which components to share across the three interfaces and which interactions to tailor to each role.
 
-- 💻 Front-end com Angular, TypeScript, RxJS e NgRx
-- 🎨 Interfaces responsivas, acessíveis e consistentes
-- 🧪 Testes, boas práticas, performance e manutenibilidade
-- 📚 Conhecimentos básicos em Java, Spring Boot, SQL, Python e MongoDB
-- 📍 São Paulo, Brasil
+*In active development · Private source code*
 
-## Stack principal
+## Tools I use
 
 <div align="center">
 
@@ -41,7 +37,7 @@ Também estou ampliando meus conhecimentos em **Java, Spring Boot, SQL, Python e
 
 </div>
 
-## Conhecimentos em evolução
+## What I'm learning
 
 <div align="center">
 
@@ -54,30 +50,10 @@ Também estou ampliando meus conhecimentos em **Java, Spring Boot, SQL, Python e
 
 </div>
 
-## Projeto atual
+I'm exploring Java, Spring Boot, Python, and databases to better understand how back-end decisions shape the front-end experience.
 
-### Agenda Aí
+## How I work
 
-Ecossistema de agendamento pensado para conectar clientes e estabelecimentos que trabalham com horários marcados.
+I keep components focused, review AI-assisted changes, and test the flows that matter to users. I enjoy working with people who bring different perspectives to product and engineering decisions.
 
-O projeto reúne experiências para **clientes, lojistas e administração**, com front-ends em Angular e APIs em Java/Spring. Nele, aplico conceitos de arquitetura modular, componentes reutilizáveis, gerenciamento de estado, autenticação, integração com APIs e experiência do usuário.
-
-> Produto em desenvolvimento contínuo, da ideia e prototipação até a implementação técnica.
-
-## Como eu trabalho
-
-- Código legível e fácil de manter
-- Componentes reutilizáveis e arquitetura escalável
-- Decisões guiadas pela experiência do usuário
-- Colaboração, aprendizado constante e visão de produto
-- Uso consciente de IA para acelerar entregas sem abrir mão da qualidade
-
-<div align="center">
-
-### Vamos conversar?
-
-Estou sempre aberto a trocar ideias sobre tecnologia, produtos digitais e oportunidades.
-
-[![LinkedIn](https://img.shields.io/badge/Conectar%20no%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilo-ag)
-
-</div>
+I'm open to conversations about front-end development, digital products, and new opportunities. [Get in touch on LinkedIn](https://www.linkedin.com/in/danilo-ag).
